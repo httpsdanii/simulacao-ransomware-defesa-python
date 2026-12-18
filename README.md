@@ -1,8 +1,25 @@
-# Lab de Cibersegurança em Python: Simulação de Ransomware e Estratégias de Defesa
+# 🔐 Lab de Cibersegurança em Python: Simulação de Ransomware e Estratégias de Defesa
 
-> **Aviso Legal e Ético:** Este repositório tem finalidade **estritamente educacional**, desenvolvido como parte de um desafio prático da **DIO (Digital Innovation One)** em um ambiente 100% controlado e com arquivos fictícios. Nenhuma técnica aqui descrita deve ser utilizada contra sistemas sem autorização explícita.
+> Projeto desenvolvido como desafio prático da [DIO (Digital Innovation One)](https://www.dio.me/).  
+> Objetivo: compreender, em ambiente 100% controlado e com arquivos fictícios, como ameaças como **Ransomware** e **Keylogger** operam — e como detectá-las, mitigá-las e proteger sistemas e usuários no mundo real.
 
-## Sobre o Projeto
+⚠️ **Aviso legal e ético:** Este repositório tem finalidade **estritamente educacional**. Todos os experimentos descritos foram conduzidos em ambiente controlado e exclusivamente com arquivos fictícios. Utilizar técnicas semelhantes contra sistemas sem autorização expressa é crime (no Brasil, Lei nº 12.737/2012 — "Lei Carolina Dieckmann" — e Lei nº 14.155/2021).
+
+---
+
+## 📑 Sumário
+
+- [Sobre o Projeto](#-sobre-o-projeto)
+- [Estrutura do Repositório](#-estrutura-do-repositório)
+- [Parte 1 — Ransomware Simulado](#-parte-1--ransomware-simulado-criptografia-e-descriptografia)
+- [Parte 2 — Keylogger e Exfiltração de Dados](#-parte-2--keylogger-e-exfiltração-de-dados-estudo-conceitual)
+- [Reflexão sobre Defesa, Detecção e Mitigação](#-reflexão-sobre-defesa-detecção-e-mitigação)
+- [Principais Aprendizados](#-principais-aprendizados)
+- [Referências Oficiais](#-referências-oficiais)
+
+---
+
+## 🎯 Sobre o Projeto
 
 O objetivo deste projeto é compreender, na prática e de forma segura, como ameaças digitais como **Ransomware** e **Keylogger** operam — e, principalmente, como detectá-las, mitigá-las e proteger sistemas e usuários no mundo real.
 
@@ -15,7 +32,7 @@ Por boas práticas de segurança da informação e uso responsável de código a
 
 ---
 
-## Estrutura do Repositório
+## 📂 Estrutura do Repositório
 
 ```text
 simulacao-ransomware-defesa-python/
@@ -29,7 +46,7 @@ simulacao-ransomware-defesa-python/
 
 ---
 
-## Parte 1 — Ransomware Simulado (Criptografia e Descriptografia)
+## 🔒 Parte 1 — Ransomware Simulado (Criptografia e Descriptografia)
 
 ### Como funciona o fluxo
 
@@ -46,7 +63,7 @@ simulacao-ransomware-defesa-python/
 1. Clone o repositório:
 
    ```bash
-   git clone https://github.com/httpsdanii/simulacao-ransomware-defesa-python.git
+   git clone [https://github.com/httpsdanii/simulacao-ransomware-defesa-python.git](https://github.com/httpsdanii/simulacao-ransomware-defesa-python.git)
    cd simulacao-ransomware-defesa-python
    ```
 
@@ -74,11 +91,11 @@ simulacao-ransomware-defesa-python/
 
    O conteúdo original dos arquivos fictícios será restaurado.
 
-> **Dica de segurança nos testes:** se você já tiver executado o script de criptografia, rode `descriptografar.py` antes de testar novamente para evitar criptografar os arquivos duas vezes e perder a leitura original.
+> 📌 **Dica de segurança nos testes:** se você já tiver executado o script de criptografia, rode `descriptografar.py` antes de testar novamente para evitar criptografar os arquivos duas vezes e perder a leitura original.
 
 ---
 
-## Parte 2 — Keylogger e Exfiltração de Dados (Estudo Conceitual)
+## 💻 Parte 2 — Keylogger e Exfiltração de Dados (Estudo Conceitual)
 
 Durante as aulas e estudos em laboratório isolado, foi analisada a arquitetura básica de um **Keylogger** em três estágios:
 
@@ -88,7 +105,7 @@ Durante as aulas e estudos em laboratório isolado, foi analisada a arquitetura 
 
 ---
 
-## Reflexão sobre Defesa, Detecção e Mitigação
+## 🛡️ Reflexão sobre Defesa, Detecção e Mitigação
 
 Entender o funcionamento básico dessas ameaças reforça que a proteção depende de múltiplas camadas (**Defesa em Profundidade**):
 
@@ -104,7 +121,7 @@ Entender o funcionamento básico dessas ameaças reforça que a proteção depen
 
 ---
 
-## Principais Aprendizados
+## 💡 Principais Aprendizados
 
 - Como a criptografia simétrica (Fernet) pode ser tanto uma ferramenta essencial de proteção quanto um vetor de ataque quando mal utilizada.
 - A importância de validar caminhos, tratar exceções e evitar expor chaves e credenciais em repositórios públicos.
@@ -113,7 +130,7 @@ Entender o funcionamento básico dessas ameaças reforça que a proteção depen
 
 ---
 
-## Referências Oficiais
+## 📚 Referências Oficiais
 
 - [Python — Documentação Oficial](https://docs.python.org/3/)
 - [Cryptography (Fernet)](https://cryptography.io/)
@@ -121,6 +138,8 @@ Entender o funcionamento básico dessas ameaças reforça que a proteção depen
 - [smtplib — Envio de E-mails com Python](https://docs.python.org/3/library/smtplib.html)
 - [GitHub Markdown](https://docs.github.com/pt/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
-## Autora
+---
+
+## 👩‍💻 Autora
 
 Desenvolvido por **Daniela Varela** — [GitHub (@httpsdanii)](https://github.com/httpsdanii)
