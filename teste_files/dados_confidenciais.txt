@@ -1,0 +1,4 @@
+nome: Usuario Exemplo
+usuario: usuario.exemplo
+linkedin: linkedin.com/in/usuario-exemplo-teste
+senha: 1234@Ficticia
